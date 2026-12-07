@@ -1,50 +1,50 @@
 {
-  "$schema": "https://cirqua.dev/schemas/market-index.v1.json",
+  "$schema": "https://kaelvik.dev/schemas/market-index.v1.json",
   "indexVersion": 1,
-  "name": "方圆官方市场",
-  "updatedAt": "2026-12-03",
+  "name": "Kaelvik 官方市场",
+  "updatedAt": "2026-12-07",
   "extensions": [
     {
-      "id": "cirqua.hero-card",
+      "id": "kaelvik.hero-card",
       "name": "英雄卡",
       "type": "hero-card",
       "version": "1.0.0",
-      "description": "工作台首页的英雄卡：可换颜色、立绘和文案，带指针视差效果，也能上传自己的图片。从方圆桌面端内置功能拆分而来。",
-      "author": "方圆 Cirqua",
+      "description": "工作台首页的英雄卡：可换颜色、立绘和文案，带指针视差效果，也能上传自己的图片。从桌面端内置功能拆分而来。",
+      "author": "Kaelvik",
       "tags": [
         "首页",
         "立绘",
         "官方"
       ],
-      "manifest": "extensions/cirqua.hero-card/1.0.0/manifest.json",
-      "sha256": "cb5d227f23093c06819e4ee6086d1aed037c768dc60167bb4bb483783a4ad2d3",
+      "manifest": "extensions/kaelvik.hero-card/1.0.0/manifest.json",
+      "sha256": "038657ac536e55a0bd47bba972ab1cd8947d9c086d6e949726fa4422a1b39295",
       "size": 622557
     },
     {
-      "id": "cirqua.skill-decompile",
+      "id": "kaelvik.skill-decompile",
       "name": "二进制分析",
       "type": "skill",
       "version": "1.0.0",
       "description": "教 Agent 分析 PE 二进制：PE 骨架、.NET 元数据、反汇编，用于自有或获授权资产的审计摸底。",
-      "author": "方圆",
-      "manifest": "extensions/cirqua.skill-decompile/1.0.0/manifest.json",
-      "sha256": "3f95a8d8e578dd6ec9c7b212c2e3380cb8a787b2cb1fe49151f1d10fe1c29e99",
+      "author": "Kaelvik",
+      "manifest": "extensions/kaelvik.skill-decompile/1.0.0/manifest.json",
+      "sha256": "0a44cf1abb06c56ae5b29bd5b65dd06f8301180b94f78e8dfbd5e7f6adca195a",
       "size": 5345
     },
     {
-      "id": "cirqua.theme-celadon",
+      "id": "kaelvik.theme-celadon",
       "name": "青瓷",
       "type": "theme",
       "version": "1.0.0",
       "description": "示例主题：青瓷色调，深浅两种外观都有对应的底色和线条，圆角稍大。只包含设计 token，不含任何代码。",
-      "author": "方圆 Cirqua",
+      "author": "Kaelvik",
       "tags": [
         "主题",
         "示例",
         "官方"
       ],
-      "manifest": "extensions/cirqua.theme-celadon/1.0.0/manifest.json",
-      "sha256": "42b229a832ea565cfc6fb594d6f1ab6a9f633312f0a3f128b6ea537ca034cb0d",
+      "manifest": "extensions/kaelvik.theme-celadon/1.0.0/manifest.json",
+      "sha256": "d3267b0f074cdbe7296c4ed3e1c9aec1843dfd3722fed1cc672fa16291dfc920",
       "size": 582
     }
   ]

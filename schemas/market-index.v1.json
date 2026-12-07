@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://cirqua.dev/schemas/market-index.v1.json",
-  "title": "Cirqua market index",
+  "$id": "https://kaelvik.dev/schemas/market-index.v1.json",
+  "title": "Kaelvik market index",
   "type": "object",
   "required": [
     "indexVersion",

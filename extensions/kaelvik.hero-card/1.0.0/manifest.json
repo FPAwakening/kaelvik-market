@@ -1,14 +1,14 @@
 {
-  "$schema": "https://cirqua.dev/schemas/extension-manifest.v1.json",
+  "$schema": "https://kaelvik.dev/schemas/extension-manifest.v1.json",
   "manifestVersion": 1,
-  "id": "cirqua.hero-card",
+  "id": "kaelvik.hero-card",
   "name": "英雄卡",
   "version": "1.0.0",
   "type": "hero-card",
-  "description": "工作台首页的英雄卡：可换颜色、立绘和文案，带指针视差效果，也能上传自己的图片。从方圆桌面端内置功能拆分而来。",
+  "description": "工作台首页的英雄卡：可换颜色、立绘和文案，带指针视差效果，也能上传自己的图片。从桌面端内置功能拆分而来。",
   "author": {
-    "name": "方圆 Cirqua",
-    "url": "https://github.com/FPAwakening/cirqua"
+    "name": "Kaelvik",
+    "url": "https://github.com/FPAwakening/kaelvik"
   },
   "license": "Apache-2.0",
   "tags": [
@@ -17,7 +17,7 @@
     "官方"
   ],
   "engines": {
-    "cirqua": ">=0.0.0"
+    "kaelvik": ">=0.0.0"
   },
   "permissions": [
     "ui.home-card"
@@ -67,7 +67,7 @@
   ],
   "signature": {
     "algorithm": "ed25519",
-    "keyId": "cirqua-official-2026",
-    "value": "0914c9cb74bab6d33ab1721876e8dbed27575dfd29a9b51bfd2dbf765c4caf891e01939ad4a0ac7e367d75b393cb641e3a6b597a11287fcda2bd24023be7ed08"
+    "keyId": "kaelvik-official-2026",
+    "value": "a0e223e4953904282b174d53aaf6c3fe2e1a49ee9dae1e85196ff179a4fd7ed4a0d5882d934ae0d03c5ee34d2c39c9eface7a4d7432faa0b1f1d8fc4ffdb040d"
   }
 }

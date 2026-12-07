@@ -1,17 +1,17 @@
 {
-  "$schema": "https://cirqua.dev/schemas/extension-manifest.v1.json",
+  "$schema": "https://kaelvik.dev/schemas/extension-manifest.v1.json",
   "manifestVersion": 1,
-  "id": "cirqua.skill-decompile",
+  "id": "kaelvik.skill-decompile",
   "name": "二进制分析",
   "version": "1.0.0",
   "type": "skill",
   "description": "教 Agent 分析 PE 二进制：PE 骨架、.NET 元数据、反汇编，用于自有或获授权资产的审计摸底。",
   "author": {
-    "name": "方圆"
+    "name": "Kaelvik"
   },
   "license": "MIT",
   "engines": {
-    "cirqua": ">=0.0.0"
+    "kaelvik": ">=0.0.0"
   },
   "permissions": [
     "agent.skill"
@@ -26,7 +26,7 @@
   ],
   "signature": {
     "algorithm": "ed25519",
-    "keyId": "cirqua-official-2026",
-    "value": "3b670b719cb933ef27f5dd98b7fd0f13b215d9b4cdceebeb95d95634e4b3280a83f27e64a5a9b2ee921ca0518c65b9b7e13f1f2a594577d9aededb18f473d903"
+    "keyId": "kaelvik-official-2026",
+    "value": "dc80078840185900187f44b7165fc798f60d7d465839dc3e05609648660c31665e1c1331ff2b8c3edfacfa1a2d36c98e3f0090fffa698486e4908c1b5c218105"
   }
 }
