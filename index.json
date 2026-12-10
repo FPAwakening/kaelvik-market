@@ -2,13 +2,13 @@
   "$schema": "https://kaelvik.dev/schemas/market-index.v1.json",
   "indexVersion": 1,
   "name": "Kaelvik 官方市场",
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-10",
   "extensions": [
     {
       "id": "kaelvik.hero-card",
       "name": "英雄卡",
       "type": "hero-card",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "工作台首页的英雄卡：可换颜色、立绘和文案，带指针视差效果，也能上传自己的图片。从桌面端内置功能拆分而来。",
       "author": "Kaelvik",
       "tags": [
@@ -16,9 +16,9 @@
         "立绘",
         "官方"
       ],
-      "manifest": "extensions/kaelvik.hero-card/1.0.0/manifest.json",
-      "sha256": "038657ac536e55a0bd47bba972ab1cd8947d9c086d6e949726fa4422a1b39295",
-      "size": 622557
+      "manifest": "extensions/kaelvik.hero-card/1.0.1/manifest.json",
+      "sha256": "a061bb26d839a9ee22599b55a7175743924acb2d80a6973974562cbe4531e7e1",
+      "size": 623679
     },
     {
       "id": "kaelvik.skill-decompile",

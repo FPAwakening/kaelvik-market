@@ -3,7 +3,7 @@
   "manifestVersion": 1,
   "id": "kaelvik.hero-card",
   "name": "英雄卡",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "type": "hero-card",
   "description": "工作台首页的英雄卡：可换颜色、立绘和文案，带指针视差效果，也能上传自己的图片。从桌面端内置功能拆分而来。",
   "author": {
@@ -61,13 +61,13 @@
     },
     {
       "path": "hero.json",
-      "sha256": "93d6ceb59fe9e76d726b17d79b51aeec7ec3f8a8726d7eb2c9afb8ee22958456",
-      "size": 767
+      "sha256": "8140c5ee2771c4c47f96e014b73b298ce46552c8df281a0721501c08800ee6c0",
+      "size": 1889
     }
   ],
   "signature": {
     "algorithm": "ed25519",
     "keyId": "kaelvik-official-2026",
-    "value": "a0e223e4953904282b174d53aaf6c3fe2e1a49ee9dae1e85196ff179a4fd7ed4a0d5882d934ae0d03c5ee34d2c39c9eface7a4d7432faa0b1f1d8fc4ffdb040d"
+    "value": "d69d9d7452948b52908e84e0276f121fe7d45fdb56929bd864266139104220879267bb810092061f020eaaa5fb720f2bdc2e30148838049bdd1b017d30810e0b"
   }
 }
