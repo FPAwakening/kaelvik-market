@@ -1,15 +1,60 @@
 {
-  "title": "今天做点什么",
-  "sub": "选择项目目录，然后把任务交给 Agent",
+  "title": {
+    "zh-CN": "今天做点什么",
+    "en": "What shall we do today",
+    "ja": "今日は何をしますか",
+    "ko": "오늘은 무엇을 할까요"
+  },
+  "sub": {
+    "zh-CN": "选择项目目录，然后把任务交给 Agent",
+    "en": "Pick a project directory and hand the task to the agent",
+    "ja": "プロジェクトを選んで、タスクをエージェントに任せましょう",
+    "ko": "프로젝트 디렉터리를 선택하고 작업을 에이전트에 맡기세요"
+  },
   "defaultArt": "sentinel",
   "defaultColour": "plain",
   "artwork": [
-    { "id": "sentinel", "label": "守望者", "file": "art/sentinel.webp", "tint": true },
-    { "id": "strategist", "label": "工程师", "file": "art/strategist.webp", "tint": true },
-    { "id": "back", "label": "回望", "file": "art/back.webp", "tint": false },
-    { "id": "lifter", "label": "举铁", "file": "art/lifter.webp", "tint": false },
-    { "id": "boxer", "label": "缠带", "file": "art/boxer.webp", "tint": false },
-    { "id": "flex", "label": "背肌", "file": "art/flex.webp", "tint": false },
-    { "id": "fox", "label": "小狐", "file": "art/fox.webp", "tint": false }
+    {
+      "id": "sentinel",
+      "label": { "zh-CN": "守望者", "en": "Sentinel", "ja": "センチネル", "ko": "파수꾼" },
+      "file": "art/sentinel.webp",
+      "tint": true
+    },
+    {
+      "id": "strategist",
+      "label": { "zh-CN": "工程师", "en": "Strategist", "ja": "ストラテジスト", "ko": "전략가" },
+      "file": "art/strategist.webp",
+      "tint": true
+    },
+    {
+      "id": "back",
+      "label": { "zh-CN": "回望", "en": "Glance back", "ja": "振り返る", "ko": "뒤돌아보기" },
+      "file": "art/back.webp",
+      "tint": false
+    },
+    {
+      "id": "lifter",
+      "label": { "zh-CN": "举铁", "en": "Lifter", "ja": "リフター", "ko": "리프터" },
+      "file": "art/lifter.webp",
+      "tint": false
+    },
+    {
+      "id": "boxer",
+      "label": { "zh-CN": "缠带", "en": "Boxer", "ja": "ボクサー", "ko": "복서" },
+      "file": "art/boxer.webp",
+      "tint": false
+    },
+    {
+      "id": "flex",
+      "label": { "zh-CN": "背肌", "en": "Flex", "ja": "フレックス", "ko": "플렉스" },
+      "file": "art/flex.webp",
+      "tint": false
+    },
+    {
+      "id": "fox",
+      "label": { "zh-CN": "小狐", "en": "Fox", "ja": "キツネ", "ko": "여우" },
+      "file": "art/fox.webp",
+      "tint": false
+    }
   ]
 }

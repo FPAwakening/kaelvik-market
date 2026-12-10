@@ -1,7 +1,7 @@
 {
   "id": "kaelvik.hero-card",
   "name": "英雄卡",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "type": "hero-card",
   "description": "工作台首页的英雄卡：可换颜色、立绘和文案，带指针视差效果，也能上传自己的图片。从桌面端内置功能拆分而来。",
   "author": { "name": "Kaelvik", "url": "https://github.com/FPAwakening/kaelvik" },
