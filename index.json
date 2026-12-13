@@ -2,7 +2,7 @@
   "$schema": "https://kaelvik.dev/schemas/market-index.v1.json",
   "indexVersion": 1,
   "name": "Kaelvik 官方市场",
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-13",
   "extensions": [
     {
       "id": "kaelvik.hero-card",
@@ -30,6 +30,23 @@
       "manifest": "extensions/kaelvik.skill-decompile/1.0.0/manifest.json",
       "sha256": "0a44cf1abb06c56ae5b29bd5b65dd06f8301180b94f78e8dfbd5e7f6adca195a",
       "size": 5345
+    },
+    {
+      "id": "kaelvik.skill-order-reconcile",
+      "name": "订单对账",
+      "type": "skill",
+      "version": "1.0.0",
+      "description": "按订单号只读核对人民币订单和收款，列出缺单、重复记录和金额差异，支持按分设置容差。",
+      "author": "Kaelvik",
+      "tags": [
+        "ERP",
+        "对账",
+        "财务",
+        "只读"
+      ],
+      "manifest": "extensions/kaelvik.skill-order-reconcile/1.0.0/manifest.json",
+      "sha256": "d3cb7f445019f1344ad639d155a4bbdfd9270c62e1ee84c3fbecceb48d4f611a",
+      "size": 3286
     },
     {
       "id": "kaelvik.theme-celadon",
