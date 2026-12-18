@@ -2,66 +2,115 @@
   "$schema": "https://kaelvik.dev/schemas/market-index.v1.json",
   "indexVersion": 1,
   "name": "Kaelvik 官方市场",
-  "updatedAt": "2026-12-13",
+  "updatedAt": "2026-12-18",
   "extensions": [
     {
       "id": "kaelvik.hero-card",
-      "name": "英雄卡",
+      "name": {
+        "zh-CN": "英雄卡",
+        "en": "Hero card",
+        "ja": "ヒーローカード",
+        "ko": "히어로 카드"
+      },
       "type": "hero-card",
-      "version": "1.0.1",
-      "description": "工作台首页的英雄卡：可换颜色、立绘和文案，带指针视差效果，也能上传自己的图片。从桌面端内置功能拆分而来。",
+      "version": "1.0.2",
+      "description": {
+        "zh-CN": "工作台首页的英雄卡：可换颜色、立绘和文案，带指针视差效果，也能上传自己的图片。从桌面端内置功能拆分而来。",
+        "en": "The hero card on the home page: colours, artwork and wording of your choice, a pointer parallax effect, and your own pictures too. Split out of the desktop's built-in feature.",
+        "ja": "ホーム画面のヒーローカード：色・イラスト・文言を変更でき、ポインターに追従する視差効果つき。自分の画像もアップロードできます。デスクトップ内蔵機能から分離したものです。",
+        "ko": "홈 화면의 히어로 카드: 색상, 일러스트, 문구를 바꿀 수 있고 포인터 시차 효과가 있으며, 직접 이미지를 올릴 수도 있습니다. 데스크톱 내장 기능에서 분리되었습니다."
+      },
       "author": "Kaelvik",
       "tags": [
         "首页",
         "立绘",
-        "官方"
+        "官方",
+        "home",
+        "artwork",
+        "official"
       ],
-      "manifest": "extensions/kaelvik.hero-card/1.0.1/manifest.json",
-      "sha256": "a061bb26d839a9ee22599b55a7175743924acb2d80a6973974562cbe4531e7e1",
+      "manifest": "extensions/kaelvik.hero-card/1.0.2/manifest.json",
+      "sha256": "c0e6e61f76c565e6949e498bb05831735464df4d94b210e0bd275e51338729fb",
       "size": 623679
     },
     {
       "id": "kaelvik.skill-decompile",
-      "name": "二进制分析",
+      "name": {
+        "zh-CN": "二进制分析",
+        "en": "Binary analysis",
+        "ja": "バイナリ分析",
+        "ko": "바이너리 분석"
+      },
       "type": "skill",
-      "version": "1.0.0",
-      "description": "教 Agent 分析 PE 二进制：PE 骨架、.NET 元数据、反汇编，用于自有或获授权资产的审计摸底。",
+      "version": "1.0.1",
+      "description": {
+        "zh-CN": "教 Agent 分析 PE 二进制：PE 骨架、.NET 元数据、反汇编，用于自有或获授权资产的审计摸底。",
+        "en": "Teaches the agent to analyse PE binaries: the PE skeleton, .NET metadata and disassembly, for a first audit of assets you own or are licensed to use.",
+        "ja": "PE バイナリの分析を Agent に教えます：PE 構造、.NET メタデータ、逆アセンブル。所有または権限のある資産の監査向けです。",
+        "ko": "에이전트에게 PE 바이너리 분석을 가르칩니다: PE 구조, .NET 메타데이터, 디스어셈블리. 소유하거나 사용 허가를 받은 자산의 감사용입니다."
+      },
       "author": "Kaelvik",
-      "manifest": "extensions/kaelvik.skill-decompile/1.0.0/manifest.json",
-      "sha256": "0a44cf1abb06c56ae5b29bd5b65dd06f8301180b94f78e8dfbd5e7f6adca195a",
+      "manifest": "extensions/kaelvik.skill-decompile/1.0.1/manifest.json",
+      "sha256": "0a7161b4d372ae920b17bc0dab5d5df8f96d23d4692c8c6152b037854a10ee2a",
       "size": 5345
     },
     {
       "id": "kaelvik.skill-order-reconcile",
-      "name": "订单对账",
+      "name": {
+        "zh-CN": "订单对账",
+        "en": "Order reconciliation",
+        "ja": "注文照合",
+        "ko": "주문 대조"
+      },
       "type": "skill",
-      "version": "1.0.0",
-      "description": "按订单号只读核对人民币订单和收款，列出缺单、重复记录和金额差异，支持按分设置容差。",
+      "version": "1.0.1",
+      "description": {
+        "zh-CN": "按订单号只读核对人民币订单和收款，列出缺单、重复记录和金额差异，支持按分设置容差。",
+        "en": "Read-only reconciliation of CNY orders against payments by order number: lists missing orders, duplicate records and amount mismatches, with a tolerance you set in cents.",
+        "ja": "注文番号で人民元の注文と入金を読み取り専用で照合し、欠落・重複・金額差異を一覧化します。許容誤差は分単位で設定できます。",
+        "ko": "주문 번호로 위안화 주문과 입금을 읽기 전용으로 대조하고, 누락·중복·금액 차이를 나열합니다. 허용 오차는 펀 단위로 설정할 수 있습니다."
+      },
       "author": "Kaelvik",
       "tags": [
         "ERP",
         "对账",
         "财务",
-        "只读"
+        "只读",
+        "reconcile",
+        "finance",
+        "read-only"
       ],
-      "manifest": "extensions/kaelvik.skill-order-reconcile/1.0.0/manifest.json",
-      "sha256": "d3cb7f445019f1344ad639d155a4bbdfd9270c62e1ee84c3fbecceb48d4f611a",
+      "manifest": "extensions/kaelvik.skill-order-reconcile/1.0.1/manifest.json",
+      "sha256": "53d96436988d83f86436fe467845b378b663dd1693ba2f3d02b2af0bc338d2f0",
       "size": 3286
     },
     {
       "id": "kaelvik.theme-celadon",
-      "name": "青瓷",
+      "name": {
+        "zh-CN": "青瓷",
+        "en": "Celadon",
+        "ja": "青磁",
+        "ko": "청자"
+      },
       "type": "theme",
-      "version": "1.0.0",
-      "description": "示例主题：青瓷色调，深浅两种外观都有对应的底色和线条，圆角稍大。只包含设计 token，不含任何代码。",
+      "version": "1.0.1",
+      "description": {
+        "zh-CN": "示例主题：青瓷色调，深浅两种外观都有对应的底色和线条，圆角稍大。只包含设计 token，不含任何代码。",
+        "en": "Example theme: celadon tones with matching surfaces and lines for both dark and light appearances, and slightly rounder corners. Design tokens only, no code at all.",
+        "ja": "サンプルテーマ：青磁の色調。ダーク・ライト両方に対応した下地と線、やや大きめの角丸。デザイン token のみでコードは含みません。",
+        "ko": "예시 테마: 청자 색조. 다크·라이트 모두에 맞는 배경과 선, 조금 더 둥근 모서리. 디자인 토큰만 포함하고 코드는 없습니다."
+      },
       "author": "Kaelvik",
       "tags": [
         "主题",
         "示例",
-        "官方"
+        "官方",
+        "theme",
+        "example",
+        "official"
       ],
-      "manifest": "extensions/kaelvik.theme-celadon/1.0.0/manifest.json",
-      "sha256": "d3267b0f074cdbe7296c4ed3e1c9aec1843dfd3722fed1cc672fa16291dfc920",
+      "manifest": "extensions/kaelvik.theme-celadon/1.0.1/manifest.json",
+      "sha256": "677d8961c001df36fcc5344570f2992a703f873ff2f1037bb06428eb16d45843",
       "size": 582
     }
   ]

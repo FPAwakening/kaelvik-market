@@ -2,10 +2,20 @@
   "$schema": "https://kaelvik.dev/schemas/extension-manifest.v1.json",
   "manifestVersion": 1,
   "id": "kaelvik.hero-card",
-  "name": "英雄卡",
-  "version": "1.0.1",
+  "name": {
+    "zh-CN": "英雄卡",
+    "en": "Hero card",
+    "ja": "ヒーローカード",
+    "ko": "히어로 카드"
+  },
+  "version": "1.0.2",
   "type": "hero-card",
-  "description": "工作台首页的英雄卡：可换颜色、立绘和文案，带指针视差效果，也能上传自己的图片。从桌面端内置功能拆分而来。",
+  "description": {
+    "zh-CN": "工作台首页的英雄卡：可换颜色、立绘和文案，带指针视差效果，也能上传自己的图片。从桌面端内置功能拆分而来。",
+    "en": "The hero card on the home page: colours, artwork and wording of your choice, a pointer parallax effect, and your own pictures too. Split out of the desktop's built-in feature.",
+    "ja": "ホーム画面のヒーローカード：色・イラスト・文言を変更でき、ポインターに追従する視差効果つき。自分の画像もアップロードできます。デスクトップ内蔵機能から分離したものです。",
+    "ko": "홈 화면의 히어로 카드: 색상, 일러스트, 문구를 바꿀 수 있고 포인터 시차 효과가 있으며, 직접 이미지를 올릴 수도 있습니다. 데스크톱 내장 기능에서 분리되었습니다."
+  },
   "author": {
     "name": "Kaelvik",
     "url": "https://github.com/FPAwakening/kaelvik"
@@ -14,7 +24,10 @@
   "tags": [
     "首页",
     "立绘",
-    "官方"
+    "官方",
+    "home",
+    "artwork",
+    "official"
   ],
   "engines": {
     "kaelvik": ">=0.0.0"
@@ -68,6 +81,6 @@
   "signature": {
     "algorithm": "ed25519",
     "keyId": "kaelvik-official-2026",
-    "value": "d69d9d7452948b52908e84e0276f121fe7d45fdb56929bd864266139104220879267bb810092061f020eaaa5fb720f2bdc2e30148838049bdd1b017d30810e0b"
+    "value": "9c72980c39a145d80b26cb43c924bb6b69d22cc52837dd3b51389f1d0a902f8c3036897b9d1fe6430528c99407168e42293830ca438d5805a5569e6ba9030703"
   }
 }

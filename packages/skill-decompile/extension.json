@@ -1,9 +1,14 @@
 {
   "id": "kaelvik.skill-decompile",
-  "name": "二进制分析",
-  "version": "1.0.0",
+  "name": { "zh-CN": "二进制分析", "en": "Binary analysis", "ja": "バイナリ分析", "ko": "바이너리 분석" },
+  "version": "1.0.1",
   "type": "skill",
-  "description": "教 Agent 分析 PE 二进制：PE 骨架、.NET 元数据、反汇编，用于自有或获授权资产的审计摸底。",
+  "description": {
+    "zh-CN": "教 Agent 分析 PE 二进制：PE 骨架、.NET 元数据、反汇编，用于自有或获授权资产的审计摸底。",
+    "en": "Teaches the agent to analyse PE binaries: the PE skeleton, .NET metadata and disassembly, for a first audit of assets you own or are licensed to use.",
+    "ja": "PE バイナリの分析を Agent に教えます：PE 構造、.NET メタデータ、逆アセンブル。所有または権限のある資産の監査向けです。",
+    "ko": "에이전트에게 PE 바이너리 분석을 가르칩니다: PE 구조, .NET 메타데이터, 디스어셈블리. 소유하거나 사용 허가를 받은 자산의 감사용입니다."
+  },
   "author": { "name": "Kaelvik" },
   "license": "MIT",
   "engines": { "kaelvik": ">=0.0.0" },
