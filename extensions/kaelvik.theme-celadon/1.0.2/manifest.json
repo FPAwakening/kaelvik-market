@@ -1,0 +1,51 @@
+{
+  "$schema": "https://kaelvik.dev/schemas/extension-manifest.v1.json",
+  "manifestVersion": 1,
+  "id": "kaelvik.theme-celadon",
+  "name": {
+    "zh-CN": "青瓷",
+    "en": "Celadon",
+    "ja": "青磁",
+    "ko": "청자"
+  },
+  "version": "1.0.2",
+  "type": "theme",
+  "description": {
+    "zh-CN": "示例主题：青瓷色调，深浅两种外观都有对应的底色和线条，圆角稍大。只包含设计 token，不含任何代码。",
+    "en": "Example theme: celadon tones with matching surfaces and lines for both dark and light appearances, and slightly rounder corners. Design tokens only, no code at all.",
+    "ja": "サンプルテーマ：青磁の色調。ダーク・ライト両方に対応した下地と線、やや大きめの角丸。デザイン token のみでコードは含みません。",
+    "ko": "예시 테마: 청자 색조. 다크·라이트 모두에 맞는 배경과 선, 조금 더 둥근 모서리. 디자인 토큰만 포함하고 코드는 없습니다."
+  },
+  "author": {
+    "name": "Kaelvik",
+    "url": "https://github.com/FPAwakening/kaelvik"
+  },
+  "license": "AGPL-3.0-only",
+  "tags": [
+    "主题",
+    "示例",
+    "官方",
+    "theme",
+    "example",
+    "official"
+  ],
+  "engines": {
+    "kaelvik": ">=0.0.0"
+  },
+  "permissions": [
+    "ui.theme"
+  ],
+  "entry": "theme.json",
+  "files": [
+    {
+      "path": "theme.json",
+      "sha256": "c21f56a508ce8f36c2184ab22581e8d56224e92258b42d82d59cd07f49ce2e3a",
+      "size": 582
+    }
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "keyId": "kaelvik-official-2026",
+    "value": "09f46f123045f5c0d762d5136574d2d5998456fa90690775c112f3d5ca7481a150bb947d4ad92fc7993d9c39e54752fefa9c4523f680a74b41b655ca6e45a102"
+  }
+}

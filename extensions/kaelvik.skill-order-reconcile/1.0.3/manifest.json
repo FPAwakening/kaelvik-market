@@ -1,0 +1,56 @@
+{
+  "$schema": "https://kaelvik.dev/schemas/extension-manifest.v1.json",
+  "manifestVersion": 1,
+  "id": "kaelvik.skill-order-reconcile",
+  "name": {
+    "zh-CN": "订单对账",
+    "en": "Order reconciliation",
+    "ja": "注文照合",
+    "ko": "주문 대조"
+  },
+  "version": "1.0.3",
+  "type": "skill",
+  "description": {
+    "zh-CN": "按订单号只读核对人民币订单和收款，列出缺单、重复记录和金额差异，支持按分设置容差。",
+    "en": "Read-only reconciliation of CNY orders against payments by order number: lists missing orders, duplicate records and amount mismatches, with a tolerance you set in cents.",
+    "ja": "注文番号で人民元の注文と入金を読み取り専用で照合し、欠落・重複・金額差異を一覧化します。許容誤差は分単位で設定できます。",
+    "ko": "주문 번호로 위안화 주문과 입금을 읽기 전용으로 대조하고, 누락·중복·금액 차이를 나열합니다. 허용 오차는 펀 단위로 설정할 수 있습니다."
+  },
+  "author": {
+    "name": "Kaelvik"
+  },
+  "license": "AGPL-3.0-only",
+  "engines": {
+    "kaelvik": ">=0.0.0"
+  },
+  "tags": [
+    "ERP",
+    "对账",
+    "财务",
+    "只读",
+    "reconcile",
+    "finance",
+    "read-only"
+  ],
+  "permissions": [
+    "agent.skill"
+  ],
+  "entry": "SKILL.md",
+  "files": [
+    {
+      "path": "SKILL.en.md",
+      "sha256": "2bc3a075b6e44ea7f715334b08d7057e9dcd548a33f681198008c2e93b84297d",
+      "size": 4091
+    },
+    {
+      "path": "SKILL.md",
+      "sha256": "1662e74afbfd21645467cda6d24c2436104f60fda28a38f476f2e1a6b82fb8e4",
+      "size": 3286
+    }
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "keyId": "kaelvik-official-2026",
+    "value": "050a7cf049bc231de6839d32ccd2836aef37793fcd11bb9792a3ac7a110de9b6ec618a438b2f72cd4f5914b3091c35ed05abd9d4d43f0538fd55d84a34050608"
+  }
+}

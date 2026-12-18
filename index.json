@@ -13,7 +13,7 @@
         "ko": "히어로 카드"
       },
       "type": "hero-card",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "description": {
         "zh-CN": "工作台首页的英雄卡：可换颜色、立绘和文案，带指针视差效果，也能上传自己的图片。从桌面端内置功能拆分而来。",
         "en": "The hero card on the home page: colours, artwork and wording of your choice, a pointer parallax effect, and your own pictures too. Split out of the desktop's built-in feature.",
@@ -29,8 +29,8 @@
         "artwork",
         "official"
       ],
-      "manifest": "extensions/kaelvik.hero-card/1.0.2/manifest.json",
-      "sha256": "c0e6e61f76c565e6949e498bb05831735464df4d94b210e0bd275e51338729fb",
+      "manifest": "extensions/kaelvik.hero-card/1.0.3/manifest.json",
+      "sha256": "8e95d905398be7cef60f1ec1bc964c720e097fb173cdd970ada6ce4b260f3b09",
       "size": 623679
     },
     {
@@ -42,7 +42,7 @@
         "ko": "바이너리 분석"
       },
       "type": "skill",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "description": {
         "zh-CN": "教 Agent 分析 PE 二进制：PE 骨架、.NET 元数据、反汇编，用于自有或获授权资产的审计摸底。",
         "en": "Teaches the agent to analyse PE binaries: the PE skeleton, .NET metadata and disassembly, for a first audit of assets you own or are licensed to use.",
@@ -50,8 +50,8 @@
         "ko": "에이전트에게 PE 바이너리 분석을 가르칩니다: PE 구조, .NET 메타데이터, 디스어셈블리. 소유하거나 사용 허가를 받은 자산의 감사용입니다."
       },
       "author": "Kaelvik",
-      "manifest": "extensions/kaelvik.skill-decompile/1.0.2/manifest.json",
-      "sha256": "8956779c7f7e33dca9560241478c0c596a285e27131d461379e4dcc0df873100",
+      "manifest": "extensions/kaelvik.skill-decompile/1.0.3/manifest.json",
+      "sha256": "b9c38e857ac5c5cff5a8b2fe8d956085df4d72f49f204295749e5691ddd61fee",
       "size": 11167
     },
     {
@@ -63,7 +63,7 @@
         "ko": "주문 대조"
       },
       "type": "skill",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "description": {
         "zh-CN": "按订单号只读核对人民币订单和收款，列出缺单、重复记录和金额差异，支持按分设置容差。",
         "en": "Read-only reconciliation of CNY orders against payments by order number: lists missing orders, duplicate records and amount mismatches, with a tolerance you set in cents.",
@@ -80,8 +80,8 @@
         "finance",
         "read-only"
       ],
-      "manifest": "extensions/kaelvik.skill-order-reconcile/1.0.2/manifest.json",
-      "sha256": "893a0c8975c53778a8ffeaff7e48204e2fade085317f80ba393d3b778c8d118c",
+      "manifest": "extensions/kaelvik.skill-order-reconcile/1.0.3/manifest.json",
+      "sha256": "1350f892f382711bd06ef34a084acffc13a26c4eddbf7a4f7f84822a08514b5c",
       "size": 7377
     },
     {
@@ -93,7 +93,7 @@
         "ko": "청자"
       },
       "type": "theme",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "description": {
         "zh-CN": "示例主题：青瓷色调，深浅两种外观都有对应的底色和线条，圆角稍大。只包含设计 token，不含任何代码。",
         "en": "Example theme: celadon tones with matching surfaces and lines for both dark and light appearances, and slightly rounder corners. Design tokens only, no code at all.",
@@ -109,8 +109,8 @@
         "example",
         "official"
       ],
-      "manifest": "extensions/kaelvik.theme-celadon/1.0.1/manifest.json",
-      "sha256": "677d8961c001df36fcc5344570f2992a703f873ff2f1037bb06428eb16d45843",
+      "manifest": "extensions/kaelvik.theme-celadon/1.0.2/manifest.json",
+      "sha256": "6e7b217ba75f45662762f98237ec4cff1455f73f168d05cec46aedf0fabbfa54",
       "size": 582
     }
   ]

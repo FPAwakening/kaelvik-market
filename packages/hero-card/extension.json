@@ -1,7 +1,12 @@
 {
   "id": "kaelvik.hero-card",
-  "name": { "zh-CN": "英雄卡", "en": "Hero card", "ja": "ヒーローカード", "ko": "히어로 카드" },
-  "version": "1.0.2",
+  "name": {
+    "zh-CN": "英雄卡",
+    "en": "Hero card",
+    "ja": "ヒーローカード",
+    "ko": "히어로 카드"
+  },
+  "version": "1.0.3",
   "type": "hero-card",
   "description": {
     "zh-CN": "工作台首页的英雄卡：可换颜色、立绘和文案，带指针视差效果，也能上传自己的图片。从桌面端内置功能拆分而来。",
@@ -9,10 +14,24 @@
     "ja": "ホーム画面のヒーローカード：色・イラスト・文言を変更でき、ポインターに追従する視差効果つき。自分の画像もアップロードできます。デスクトップ内蔵機能から分離したものです。",
     "ko": "홈 화면의 히어로 카드: 색상, 일러스트, 문구를 바꿀 수 있고 포인터 시차 효과가 있으며, 직접 이미지를 올릴 수도 있습니다. 데스크톱 내장 기능에서 분리되었습니다."
   },
-  "author": { "name": "Kaelvik", "url": "https://github.com/FPAwakening/kaelvik" },
-  "license": "Apache-2.0",
-  "tags": ["首页", "立绘", "官方", "home", "artwork", "official"],
-  "engines": { "kaelvik": ">=0.0.0" },
-  "permissions": ["ui.home-card"],
+  "author": {
+    "name": "Kaelvik",
+    "url": "https://github.com/FPAwakening/kaelvik"
+  },
+  "license": "AGPL-3.0-only",
+  "tags": [
+    "首页",
+    "立绘",
+    "官方",
+    "home",
+    "artwork",
+    "official"
+  ],
+  "engines": {
+    "kaelvik": ">=0.0.0"
+  },
+  "permissions": [
+    "ui.home-card"
+  ],
   "entry": "hero.json"
 }

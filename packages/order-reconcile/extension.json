@@ -1,7 +1,12 @@
 {
   "id": "kaelvik.skill-order-reconcile",
-  "name": { "zh-CN": "订单对账", "en": "Order reconciliation", "ja": "注文照合", "ko": "주문 대조" },
-  "version": "1.0.2",
+  "name": {
+    "zh-CN": "订单对账",
+    "en": "Order reconciliation",
+    "ja": "注文照合",
+    "ko": "주문 대조"
+  },
+  "version": "1.0.3",
   "type": "skill",
   "description": {
     "zh-CN": "按订单号只读核对人民币订单和收款，列出缺单、重复记录和金额差异，支持按分设置容差。",
@@ -9,10 +14,24 @@
     "ja": "注文番号で人民元の注文と入金を読み取り専用で照合し、欠落・重複・金額差異を一覧化します。許容誤差は分単位で設定できます。",
     "ko": "주문 번호로 위안화 주문과 입금을 읽기 전용으로 대조하고, 누락·중복·금액 차이를 나열합니다. 허용 오차는 펀 단위로 설정할 수 있습니다."
   },
-  "author": { "name": "Kaelvik" },
-  "license": "Apache-2.0",
-  "engines": { "kaelvik": ">=0.0.0" },
-  "tags": ["ERP", "对账", "财务", "只读", "reconcile", "finance", "read-only"],
-  "permissions": ["agent.skill"],
+  "author": {
+    "name": "Kaelvik"
+  },
+  "license": "AGPL-3.0-only",
+  "engines": {
+    "kaelvik": ">=0.0.0"
+  },
+  "tags": [
+    "ERP",
+    "对账",
+    "财务",
+    "只读",
+    "reconcile",
+    "finance",
+    "read-only"
+  ],
+  "permissions": [
+    "agent.skill"
+  ],
   "entry": "SKILL.md"
 }

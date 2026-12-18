@@ -1,7 +1,12 @@
 {
   "id": "kaelvik.theme-celadon",
-  "name": { "zh-CN": "青瓷", "en": "Celadon", "ja": "青磁", "ko": "청자" },
-  "version": "1.0.1",
+  "name": {
+    "zh-CN": "青瓷",
+    "en": "Celadon",
+    "ja": "青磁",
+    "ko": "청자"
+  },
+  "version": "1.0.2",
   "type": "theme",
   "description": {
     "zh-CN": "示例主题：青瓷色调，深浅两种外观都有对应的底色和线条，圆角稍大。只包含设计 token，不含任何代码。",
@@ -9,10 +14,24 @@
     "ja": "サンプルテーマ：青磁の色調。ダーク・ライト両方に対応した下地と線、やや大きめの角丸。デザイン token のみでコードは含みません。",
     "ko": "예시 테마: 청자 색조. 다크·라이트 모두에 맞는 배경과 선, 조금 더 둥근 모서리. 디자인 토큰만 포함하고 코드는 없습니다."
   },
-  "author": { "name": "Kaelvik", "url": "https://github.com/FPAwakening/kaelvik" },
-  "license": "Apache-2.0",
-  "tags": ["主题", "示例", "官方", "theme", "example", "official"],
-  "engines": { "kaelvik": ">=0.0.0" },
-  "permissions": ["ui.theme"],
+  "author": {
+    "name": "Kaelvik",
+    "url": "https://github.com/FPAwakening/kaelvik"
+  },
+  "license": "AGPL-3.0-only",
+  "tags": [
+    "主题",
+    "示例",
+    "官方",
+    "theme",
+    "example",
+    "official"
+  ],
+  "engines": {
+    "kaelvik": ">=0.0.0"
+  },
+  "permissions": [
+    "ui.theme"
+  ],
   "entry": "theme.json"
 }
