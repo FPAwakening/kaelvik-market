@@ -25,7 +25,7 @@ https://raw.githubusercontent.com/FPAwakening/kaelvik/marketplace/index.json
 
 ## 新增或更新扩展
 
-1. 在 `packages/` 下新建或修改目录，写好 `extension.json`。只需写 `id`、`name`、`version`、`type`、`description`、`author`、`engines`、`permissions`、`entry` 等字段；`files` 和 `signature` 由发布脚本生成。更新时必须提高 `version`。`name` 和 `description` 可以是纯字符串，也可以是按语言的映射（键形如 `"zh-CN"`、`"en"`），桌面端按界面语言显示；`tags` 只用于搜索，可以把各语言的关键词都放进去（最多 8 个）。
+1. 在 `packages/` 下新建或修改目录，写好 `extension.json`。只需写 `id`、`name`、`version`、`type`、`description`、`author`、`engines`、`permissions`、`entry` 等字段；`files` 和 `signature` 由发布脚本生成。更新时必须提高 `version`。`name` 和 `description` 可以是纯字符串，也可以是按语言的映射（键形如 `"zh-CN"`、`"en"`），桌面端按界面语言显示；`tags` 只用于搜索，可以把各语言的关键词都放进去（最多 8 个）。skill 的正文按语言放在毗邻文件里：`SKILL.en.md` 是 `SKILL.md` 的英文版（键形与界面语言一致），桌面端把匹配界面语言的那份交给 agent；没有匹配时用入口文件本身。
 2. 在 `main` 分支的仓库里运行发布脚本，参数指向本分支的工作目录：
 
    ```
