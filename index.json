@@ -42,7 +42,7 @@
         "ko": "바이너리 분석"
       },
       "type": "skill",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "description": {
         "zh-CN": "教 Agent 分析 PE 二进制：PE 骨架、.NET 元数据、反汇编，用于自有或获授权资产的审计摸底。",
         "en": "Teaches the agent to analyse PE binaries: the PE skeleton, .NET metadata and disassembly, for a first audit of assets you own or are licensed to use.",
@@ -50,9 +50,9 @@
         "ko": "에이전트에게 PE 바이너리 분석을 가르칩니다: PE 구조, .NET 메타데이터, 디스어셈블리. 소유하거나 사용 허가를 받은 자산의 감사용입니다."
       },
       "author": "Kaelvik",
-      "manifest": "extensions/kaelvik.skill-decompile/1.0.1/manifest.json",
-      "sha256": "0a7161b4d372ae920b17bc0dab5d5df8f96d23d4692c8c6152b037854a10ee2a",
-      "size": 5345
+      "manifest": "extensions/kaelvik.skill-decompile/1.0.2/manifest.json",
+      "sha256": "8956779c7f7e33dca9560241478c0c596a285e27131d461379e4dcc0df873100",
+      "size": 11167
     },
     {
       "id": "kaelvik.skill-order-reconcile",
@@ -63,7 +63,7 @@
         "ko": "주문 대조"
       },
       "type": "skill",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "description": {
         "zh-CN": "按订单号只读核对人民币订单和收款，列出缺单、重复记录和金额差异，支持按分设置容差。",
         "en": "Read-only reconciliation of CNY orders against payments by order number: lists missing orders, duplicate records and amount mismatches, with a tolerance you set in cents.",
@@ -80,9 +80,9 @@
         "finance",
         "read-only"
       ],
-      "manifest": "extensions/kaelvik.skill-order-reconcile/1.0.1/manifest.json",
-      "sha256": "53d96436988d83f86436fe467845b378b663dd1693ba2f3d02b2af0bc338d2f0",
-      "size": 3286
+      "manifest": "extensions/kaelvik.skill-order-reconcile/1.0.2/manifest.json",
+      "sha256": "893a0c8975c53778a8ffeaff7e48204e2fade085317f80ba393d3b778c8d118c",
+      "size": 7377
     },
     {
       "id": "kaelvik.theme-celadon",

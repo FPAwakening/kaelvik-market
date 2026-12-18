@@ -1,7 +1,7 @@
 {
   "id": "kaelvik.skill-order-reconcile",
   "name": { "zh-CN": "订单对账", "en": "Order reconciliation", "ja": "注文照合", "ko": "주문 대조" },
-  "version": "1.0.1",
+  "version": "1.0.2",
   "type": "skill",
   "description": {
     "zh-CN": "按订单号只读核对人民币订单和收款，列出缺单、重复记录和金额差异，支持按分设置容差。",

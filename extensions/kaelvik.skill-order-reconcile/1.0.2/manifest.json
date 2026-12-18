@@ -8,7 +8,7 @@
     "ja": "注文照合",
     "ko": "주문 대조"
   },
-  "version": "1.0.1",
+  "version": "1.0.2",
   "type": "skill",
   "description": {
     "zh-CN": "按订单号只读核对人民币订单和收款，列出缺单、重复记录和金额差异，支持按分设置容差。",
@@ -38,6 +38,11 @@
   "entry": "SKILL.md",
   "files": [
     {
+      "path": "SKILL.en.md",
+      "sha256": "2bc3a075b6e44ea7f715334b08d7057e9dcd548a33f681198008c2e93b84297d",
+      "size": 4091
+    },
+    {
       "path": "SKILL.md",
       "sha256": "1662e74afbfd21645467cda6d24c2436104f60fda28a38f476f2e1a6b82fb8e4",
       "size": 3286
@@ -46,6 +51,6 @@
   "signature": {
     "algorithm": "ed25519",
     "keyId": "kaelvik-official-2026",
-    "value": "514e303f2ea7d53f05a631373302f780c81f1898d473879193df9de6ce67aa46426b951c7c663a0a92ce82746229b65f85c07b9df2c9d065eb15ff14f44d6d03"
+    "value": "75d9a5bcc994f5edd1dc6d1eb577b9ad36729788804ed45cfca56385d850c636b0fce17a136011110dde20670f536f5d4783d2847f2edd9158e331141cd4380a"
   }
 }

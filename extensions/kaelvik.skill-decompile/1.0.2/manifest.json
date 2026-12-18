@@ -8,7 +8,7 @@
     "ja": "バイナリ分析",
     "ko": "바이너리 분석"
   },
-  "version": "1.0.1",
+  "version": "1.0.2",
   "type": "skill",
   "description": {
     "zh-CN": "教 Agent 分析 PE 二进制：PE 骨架、.NET 元数据、反汇编，用于自有或获授权资产的审计摸底。",
@@ -29,6 +29,11 @@
   "entry": "SKILL.md",
   "files": [
     {
+      "path": "SKILL.en.md",
+      "sha256": "357d34269b96860ec1c1be16568e0752976d815d8273c6746833f1f9399bf421",
+      "size": 5822
+    },
+    {
       "path": "SKILL.md",
       "sha256": "e830bc5be18419200270c2ecb86f46df5fb8696af7e0175b3264f8382848af22",
       "size": 5345
@@ -37,6 +42,6 @@
   "signature": {
     "algorithm": "ed25519",
     "keyId": "kaelvik-official-2026",
-    "value": "57bd9ff5e411ef170bb43bf44e3326b7c8f1d9992dcd879c6cb449c0703f15879b9367ddaa409b6f3a2732055570c39a413ec0b662d061e10f8c148788c05d06"
+    "value": "07bcb55d41ed75c4c801f908543f6dd57a29c071c4e07eddc6526553d863b6ef87086130057f39b838cbf1c1b962ed03e148997084b0502798369a3232a28c02"
   }
 }

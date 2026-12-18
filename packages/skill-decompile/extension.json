@@ -1,7 +1,7 @@
 {
   "id": "kaelvik.skill-decompile",
   "name": { "zh-CN": "二进制分析", "en": "Binary analysis", "ja": "バイナリ分析", "ko": "바이너리 분석" },
-  "version": "1.0.1",
+  "version": "1.0.2",
   "type": "skill",
   "description": {
     "zh-CN": "教 Agent 分析 PE 二进制：PE 骨架、.NET 元数据、反汇编，用于自有或获授权资产的审计摸底。",
