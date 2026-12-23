@@ -1,0 +1,23 @@
+{
+  "id": "kaelvik.magpie",
+  "name": "Magpie",
+  "version": "1.0.0",
+  "type": "integration",
+  "description": {
+    "zh-CN": "连接本机 Magpie，使用模型与路由组，按需接入技能、共享指令和 MCP 路由。",
+    "en": "Connect local Magpie models and routing groups, with optional skills, shared instructions and MCP routing.",
+    "ja": "ローカルの Magpie に接続し、モデル、ルーティンググループ、スキル、共有指示、MCP を利用します。",
+    "ko": "로컬 Magpie 모델, 라우팅 그룹, 스킬, 공유 지침 및 MCP 라우터를 연결합니다."
+  },
+  "author": {
+    "name": "Kaelvik"
+  },
+  "license": "AGPL-3.0-only",
+  "engines": {
+    "kaelvik": ">=0.0.0"
+  },
+  "permissions": [
+    "integration.magpie"
+  ],
+  "entry": "integration.json"
+}

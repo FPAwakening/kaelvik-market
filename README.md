@@ -23,6 +23,12 @@ Design notes live in the main repository: `docs/adr/0006-extension-market.md`.
 
 Extension names and descriptions are localized (zh-CN, en, ja, ko); the desktop shows them in the interface language.
 
+## Magpie integration
+
+Desktop builds with integration support include the signed Magpie 1.0.0 package. Install it from the Extension Center to connect to the local gateway and select models, routing groups, skills, shared instructions and MCP routing.
+
+The [integration index](integrations/index.json) is published separately. Put sources in `integrations/packages/` and run the publisher against `integrations/`. Older clients continue to use the root `index.json`.
+
 ## Repository layout
 
 | Path | Contents |

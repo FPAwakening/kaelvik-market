@@ -1,0 +1,24 @@
+{
+  "$schema": "https://kaelvik.dev/schemas/market-index.v1.json",
+  "indexVersion": 1,
+  "name": "Kaelvik Integrations",
+  "updatedAt": "2026-12-23",
+  "extensions": [
+    {
+      "id": "kaelvik.magpie",
+      "name": "Magpie",
+      "type": "integration",
+      "version": "1.0.0",
+      "description": {
+        "zh-CN": "连接本机 Magpie，使用模型与路由组，按需接入技能、共享指令和 MCP 路由。",
+        "en": "Connect local Magpie models and routing groups, with optional skills, shared instructions and MCP routing.",
+        "ja": "ローカルの Magpie に接続し、モデル、ルーティンググループ、スキル、共有指示、MCP を利用します。",
+        "ko": "로컬 Magpie 모델, 라우팅 그룹, 스킬, 공유 지침 및 MCP 라우터를 연결합니다."
+      },
+      "author": "Kaelvik",
+      "manifest": "extensions/kaelvik.magpie/1.0.0/manifest.json",
+      "sha256": "453f1ffc6288eb729720ad14751b459fd766496d2ada5e09eb3f08df08fdde0b",
+      "size": 24
+    }
+  ]
+}
