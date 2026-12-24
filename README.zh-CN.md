@@ -23,11 +23,15 @@ https://raw.githubusercontent.com/FPAwakening/kaelvik-market/main/index.json
 
 扩展名称和说明已做多语言（zh-CN、en、ja、ko），桌面端按界面语言显示。
 
+**社区作者投稿：** 请使用[社区投稿与人工审核流程](community/README.md)。请勿将未审核包放入 `packages/`。下文源码目录的维护步骤适用于项目维护者。
+
 ## Magpie 集成
 
 支持外部集成的桌面端随附 Magpie 1.0.0 签名包。在「扩展中心 → 外部集成」中安装后，可连接本机网关并选择模型、路由组、技能、共享指令和 MCP 路由。
 
 [集成索引](integrations/index.json) 独立发布。更新时将发布脚本指向 `integrations/`，源码放在 `integrations/packages/` 下。根目录的 `index.json` 继续供旧版客户端使用。
+
+[运行时扩展通道](runtime-v1/README.md) 独立审核、签名并发布 MCP 工具引用、工具调用拦截、只读专员和受管流程引用。该通道不能替换现有索引；实际发布后，新版客户端可显式添加托管索引地址。
 
 ## 目录
 

@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "channel": "stable",
+  "firstParty": {
+    "hero-card": "kaelvik.hero-card",
+    "order-reconcile": "kaelvik.skill-order-reconcile",
+    "skill-decompile": "kaelvik.skill-decompile",
+    "theme-celadon": "kaelvik.theme-celadon"
+  }
+}

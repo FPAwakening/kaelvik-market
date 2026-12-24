@@ -1,0 +1,55 @@
+name: Extension submission / 扩展投稿
+description: Submit one immutable version for review. 送审一个不可变版本。
+title: "[Submission] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Only submit public material you are entitled to distribute. The form never signs or lists a package.
+        仅提交可公开分发且已检查不含隐私信息的文件。填写表单不会签名或上架。
+  - type: input
+    id: package
+    attributes:
+      label: Extension ID and version / 扩展 ID 与版本
+      description: ID must start with your lowercase GitHub login. Use a stable x.y.z release.
+      placeholder: octocat.meeting-notes@1.0.0
+    validations:
+      required: true
+  - type: dropdown
+    id: channel
+    attributes:
+      label: Review channel / 审核通道
+      description: The package type must match the selected channel. 扩展类型必须与通道匹配。
+      options:
+        - stable (skill, theme, hero-card)
+        - runtime-v1 (mcp, hook, subagent, sop)
+    validations:
+      required: true
+  - type: input
+    id: digest
+    attributes:
+      label: Package digest / 投稿摘要
+      description: The 64-character packageDigest shown by the submission tool, not the ZIP or download hash.
+    validations:
+      required: true
+  - type: textarea
+    id: bundle
+    attributes:
+      label: Submission file / 投稿文件
+      description: Attach the generated submission JSON or give a permalink to that exact file in a public repository at a full commit SHA. Never attach keys, private data or installers.
+    validations:
+      required: true
+  - type: textarea
+    id: use
+    attributes:
+      label: Purpose, declared permissions and license / 用途、声明权限与许可证
+      description: Include verification steps, asset licenses and what changed from the previous version.
+    validations:
+      required: true
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Confirmation / 确认
+      options:
+        - label: I reviewed the exact contents and authorize their public distribution under the stated license. / 我已核对全部文件并授权按上述许可公开分发。
+          required: true
